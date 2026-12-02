@@ -20,9 +20,9 @@ Building deep learning & ML models (**MobileNet**, **YOLOv8**, **ResNet**, **BER
 | **[Ngwo Community Portal](https://github.com/Samuelnnadi/ngwo)** | Community engagement, coordination & information web platform | `JavaScript` · `Web Dev` |
 | **[Industrial Project Submission](https://github.com/Samuelnnadi/Industrial-Project-submission)** | Structured TypeScript application & end-to-end engineering deliverable | `TypeScript` · `Full-Stack` |
 
+
 #### Project Showcase Cards
-<p align="center">
-  <a href="https://github.com/Samuelnnadi/Specdums-governance-portal">
+[![Pinned Project Showcase](./project-showcase.svg)](https://github.com/Samuelnnadi?tab=repositories)
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Samuelnnadi&repo=Specdums-governance-portal&bg_color=0d1117&border_color=3b82f6&title_color=60a5fa&text_color=e6edf3&icon_color=3b82f6" alt="Specdums Governance Portal" />
   </a>
   <a href="https://github.com/Samuelnnadi/Cancer-detector">
