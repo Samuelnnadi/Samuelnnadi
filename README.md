@@ -1,4 +1,4 @@
-### 👋 Hi, I'm Samuel Nnadi — Machine Learning & Full-Stack Web Developer
+### 👋 Hi, I'm Samuel Nnadi| Machine Learning & Full-Stack Web Developer
 
 Building deep learning & ML models (**MobileNet**, **YOLOv8**, **ResNet**, **BERT**, **XGBoost**), full-stack web applications, **MongoDB** & **Firebase** backends, **Salesforce** workflows, and interactive **Tableau** & **Power BI** dashboards.
 
