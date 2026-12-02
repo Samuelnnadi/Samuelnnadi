@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="170" viewBox="0 0 760 170" role="img" aria-label="Weekly Commit and PR Velocity">
+  <rect width="760" height="170" rx="10" fill="#0d1117" stroke="#30363d" />
+  <text x="24" y="34" fill="#e6edf3" font-family="sans-serif" font-size="15" font-weight="700">Commit &amp; PR Velocity (8 Weeks)</text>
+  <text x="736" y="34" text-anchor="end" fill="#10b981" font-family="monospace" font-size="12">+24% vs prior</text>
+  <line x1="24" y1="56" x2="736" y2="56" stroke="#21262d" stroke-dasharray="4 4" />
+  <line x1="24" y1="92" x2="736" y2="92" stroke="#21262d" stroke-dasharray="4 4" />
+  <line x1="24" y1="128" x2="736" y2="128" stroke="#21262d" stroke-dasharray="4 4" />
+  <polyline fill="none" stroke="#3b82f6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="36,114 136,96 236,104 336,76 436,84 536,64 636,70 724,54" />
+  <circle cx="36" cy="114" r="4" fill="#60a5fa" />
+  <circle cx="136" cy="96" r="4" fill="#60a5fa" />
+  <circle cx="236" cy="104" r="4" fill="#60a5fa" />
+  <circle cx="336" cy="76" r="4" fill="#60a5fa" />
+  <circle cx="436" cy="84" r="4" fill="#60a5fa" />
+  <circle cx="536" cy="64" r="4" fill="#60a5fa" />
+  <circle cx="636" cy="70" r="4" fill="#60a5fa" />
+  <circle cx="724" cy="54" r="5" fill="#10b981" />
+  <text x="36" y="150" fill="#848d97" font-family="monospace" font-size="11">W1</text>
+  <text x="136" y="150" fill="#848d97" font-family="monospace" font-size="11">W2</text>
+  <text x="236" y="150" fill="#848d97" font-family="monospace" font-size="11">W3</text>
+  <text x="336" y="150" fill="#848d97" font-family="monospace" font-size="11">W4</text>
+  <text x="436" y="150" fill="#848d97" font-family="monospace" font-size="11">W5</text>
+  <text x="536" y="150" fill="#848d97" font-family="monospace" font-size="11">W6</text>
+  <text x="636" y="150" fill="#848d97" font-family="monospace" font-size="11">W7</text>
+  <text x="712" y="150" fill="#10b981" font-family="monospace" font-size="11">W8</text>
+</svg>
