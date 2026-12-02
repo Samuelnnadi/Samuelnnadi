@@ -1,6 +1,6 @@
 ### 👋 Hi, I'm Samuel Nnad;Machine Learning & Full-Stack Web Developer
 
-Building deep learning & ML models (**MobileNet**, **YOLOv8**, **ResNet**, **BERT**, **XGBoost**), full-stack web applications, **MongoDB** & **Firebase** backends, **Salesforce** workflows, and interactive **Tableau** & **Power BI** dashboards.
+Building deep learning & ML models (**MobileNet**, **YOLOv8**, **TypeScript**, **ResNet**, **UX-Stratagy**, **BERT**, **XGBoost**), full-stack web applications, **MongoDB** & **Firebase** backends, **Salesforce** workflows, and interactive **Tableau** & **Power BI** dashboards.
 
 > 🎯 **Open to:** Machine Learning, Full-Stack Web Development, Business Intelligence (Tableau / Power BI), and Salesforce Developer roles.
 
