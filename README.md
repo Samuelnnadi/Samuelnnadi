@@ -21,7 +21,7 @@ Building deep learning & ML models (**MobileNet**, **YOLOv8**, **ResNet**, **BER
 | **[Industrial Project Submission](https://github.com/Samuelnnadi/Industrial-Project-submission)** | Structured TypeScript application & end-to-end engineering deliverable | `TypeScript` · `Full-Stack` |
 
 #### Project Showcase Cards
-[![Pinned Project Showcase](./project-showcase.svg)](https://github.com/Samuelnnadi?tab=repositories)
+[![Pinned Project Showcase](./project-showcase.svg?v=2)](https://github.com/Samuelnnadi?tab=repositories)
 
 #### Core Stack & ML Models
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
