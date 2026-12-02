@@ -1,48 +1,28 @@
-### 👋 Hi, I'm Samuel Nnadi;Machine Learning & Full-Stack Web Developer
+# 👋 Hi, I'm Samuel Nnadi | Machine Learning & Full-Stack Web Developer
 
-Building deep learning & ML models (**MobileNet**, **YOLOv8**, **ResNet**, **BERT**, **XGBoost**), full-stack web applications, **MongoDB** & **Firebase** backends, **Salesforce** workflows, and interactive **Tableau** & **Power BI** dashboards.
+Building deep learning & ML models (*MobileNet, **YOLOv8, **ResNet, **BERT, **XGBoost), full-stack web applications, **MongoDB & Firebase* backends, *Salesforce* workflows, and interactive *Tableau & Power BI* dashboards[span_2](start_span)[span_2](end_span)[span_3](start_span)[span_3](end_span).
 
-> 🎯 **Open to:** Machine Learning, Full-Stack Web Development, Business Intelligence (Tableau / Power BI), and Salesforce Developer roles.
+> 🎯 Open to: Machine Learning, Full-Stack Web Development, Business Intelligence (Tableau / Power BI), and Salesforce Developer roles[span_4](start_span)[span_4](end_span)[span_5](start_span)[span_5](end_span).
 
-#### Portal Navigation
-[![Profile Home](https://img.shields.io/badge/Profile_Home-2563EB?style=for-the-badge)](https://github.com/Samuelnnadi/Samuelnnadi)
-[![Repositories](https://img.shields.io/badge/Repositories-0EA5E9?style=for-the-badge)](https://github.com/Samuelnnadi?tab=repositories)
-[![Featured Projects](https://img.shields.io/badge/Featured_Projects-7C3AED?style=for-the-badge)](#featured-projects)
-[![Charts](https://img.shields.io/badge/Charts-10B981?style=for-the-badge)](#visualizations--charts)
+### Portal Navigation
 
-#### Featured Projects
+<p align="left">
+  <a href="https://github.com/Samuelnnadi">
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=36&width=155&text=PROFILE%20HOME&fontSize=12&fontColor=ffffff&fontAlignY=52&animation=fadeIn" alt="Profile Home" />
+  </a>
+  <a href="https://github.com/Samuelnnadi?tab=repositories">
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18&height=36&width=145&text=REPOSITORIES&fontSize=12&fontColor=ffffff&fontAlignY=52&animation=fadeIn" alt="Repositories" />
+  </a>
+  <a href="#featured-projects">
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,19,24&height=36&width=185&text=FEATURED%20PROJECTS&fontSize=12&fontColor=ffffff&fontAlignY=52&animation=fadeIn" alt="Featured Projects" />
+  </a>
+  <a href="#charts">
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=10,16,22&height=36&width=110&text=CHARTS&fontSize=12&fontColor=ffffff&fontAlignY=52&animation=fadeIn" alt="Charts" />
+  </a>
+</p>
+
+### Featured Projects
+
 | Project | Domain & Impact | Stack |
 | :--- | :--- | :--- |
-| **[Specdums Governance Portal](https://github.com/Samuelnnadi/Specdums-governance-portal)** | Digital corporate governance, shareholder administration, financial tracking & resolutions portal | `JavaScript` · `HTML/CSS` · `Google Apps Script` |
-| **[Cancer Detector](https://github.com/Samuelnnadi/Cancer-detector)** | Automated medical image screening & diagnostic classification pipeline | `Python` · `Deep Learning` · `Computer Vision` |
-| **[Brain Cancer Detection](https://github.com/Samuelnnadi/brain-cancer-detection)** | MRI tumor classification and neural network evaluation workflow | `Jupyter Notebook` · `Python` · `CNN` |
-| **[Health Insurance Predictor](https://github.com/Samuelnnadi/Health-insurance-predictor)** | Predictive healthcare cost & risk modeling with regression & ensemble ML | `Jupyter Notebook` · `Python` · `XGBoost / ML` |
-| **[Ngwo Community Portal](https://github.com/Samuelnnadi/ngwo)** | Community engagement, coordination & information web platform | `JavaScript` · `Web Dev` |
-| **[Industrial Project Submission](https://github.com/Samuelnnadi/Industrial-Project-submission)** | Structured TypeScript application & end-to-end engineering deliverable | `TypeScript` · `Full-Stack` |
-
-#### Project Showcase Cards
-[![Pinned Project Showcase](./project-showcase.svg?v=2)](https://github.com/Samuelnnadi?tab=repositories)
-
-#### Core Stack & ML Models
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow_/_PyTorch-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=111827)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=111827)
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat&logo=salesforce&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=111827)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=111827)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-
-**ML Architectures:** `MobileNetV2 / V3` · `YOLOv8` · `ResNet & EfficientNet` · `BERT / Transformers` · `XGBoost & Random Forest`
-
-#### Visualizations & Charts
-![Language & Stack Breakdown](./lang-breakdown.svg)
-
-![Commit & PR Velocity](./commit-velocity.svg)
-
-#### Connect
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Samuelnnadi)
+| *Specdums* | Digital corporate governance, shareholder administration, and financial tracking | JavaScript, HTML/CSS |
