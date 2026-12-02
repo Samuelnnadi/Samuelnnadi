@@ -1,4 +1,4 @@
-### 👋 Hi, I'm Samuel Nnadi; Machine Learning & Full-Stack Web Developer
+### 👋 Hi, I'm Samuel Nnadi — Machine Learning & Full-Stack Web Developer
 
 Building deep learning & ML models (**MobileNet**, **YOLOv8**, **ResNet**, **BERT**, **XGBoost**), full-stack web applications, **MongoDB** & **Firebase** backends, **Salesforce** workflows, and interactive **Tableau** & **Power BI** dashboards.
 
@@ -20,27 +20,8 @@ Building deep learning & ML models (**MobileNet**, **YOLOv8**, **ResNet**, **BER
 | **[Ngwo Community Portal](https://github.com/Samuelnnadi/ngwo)** | Community engagement, coordination & information web platform | `JavaScript` · `Web Dev` |
 | **[Industrial Project Submission](https://github.com/Samuelnnadi/Industrial-Project-submission)** | Structured TypeScript application & end-to-end engineering deliverable | `TypeScript` · `Full-Stack` |
 
-
 #### Project Showcase Cards
 [![Pinned Project Showcase](./project-showcase.svg)](https://github.com/Samuelnnadi?tab=repositories)
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Samuelnnadi&repo=Specdums-governance-portal&bg_color=0d1117&border_color=3b82f6&title_color=60a5fa&text_color=e6edf3&icon_color=3b82f6" alt="Specdums Governance Portal" />
-  </a>
-  <a href="https://github.com/Samuelnnadi/Cancer-detector">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Samuelnnadi&repo=Cancer-detector&bg_color=0d1117&border_color=10b981&title_color=34d399&text_color=e6edf3&icon_color=10b981" alt="Cancer Detector" />
-  </a>
-  <a href="https://github.com/Samuelnnadi/brain-cancer-detection">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Samuelnnadi&repo=brain-cancer-detection&bg_color=0d1117&border_color=8b5cf6&title_color=a78bfa&text_color=e6edf3&icon_color=8b5cf6" alt="Brain Cancer Detection" />
-  </a>
-  <a href="https://github.com/Samuelnnadi/Health-insurance-predictor">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Samuelnnadi&repo=Health-insurance-predictor&bg_color=0d1117&border_color=f59e0b&title_color=fbbf24&text_color=e6edf3&icon_color=f59e0b" alt="Health Insurance Predictor" />
-  </a>
-  <a href="https://github.com/Samuelnnadi/ngwo">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Samuelnnadi&repo=ngwo&bg_color=0d1117&border_color=06b6d4&title_color=22d3ee&text_color=e6edf3&icon_color=06b6d4" alt="Ngwo" />
-  </a>
-  <a href="https://github.com/Samuelnnadi/Industrial-Project-submission">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Samuelnnadi&repo=Industrial-Project-submission&bg_color=0d1117&border_color=ec4899&title_color=f472b6&text_color=e6edf3&icon_color=ec4899" alt="Industrial Project Submission" />
-  </a>
-</p>
 
 #### Core Stack & ML Models
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
