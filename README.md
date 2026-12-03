@@ -1,4 +1,4 @@
-![Header Banner](./hero-banner.svg)
+![Cover Banner](github-profile-banner.png)
 Hi, my name is Samuel Nnadi.
 
 Machine Learning · Full-Stack Web Development · Business Intelligence (Tableau / Power BI) · Salesforce Development
