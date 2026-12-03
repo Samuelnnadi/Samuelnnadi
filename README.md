@@ -1,4 +1,4 @@
-![Samuel Nnadi — ML & Full-Stack Web Developer](./hero-banner.svg?v=3)
+<img src="./hero-banner.svg?v=5" width="100%" alt="Samuel Nnadi — ML & Full-Stack Web Developer" />
 
 > 🎯 **Open to:** Machine Learning, Full-Stack Web Development, Business Intelligence (Tableau / Power BI), and Salesforce Developer roles.
 #### Portal Navigation
