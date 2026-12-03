@@ -1,5 +1,6 @@
-![Samuel Nnadi — ML & Full-Stack Web Developer](./hero-banner.svg?v=1) Machine Learning, Full-Stack Web Development, Business Intelligence (Tableau / Power BI), and Salesforce Developer roles.
+![Samuel Nnadi — ML & Full-Stack Web Developer](./hero-banner.svg?v=3)
 
+> 🎯 **Open to:** Machine Learning, Full-Stack Web Development, Business Intelligence (Tableau / Power BI), and Salesforce Developer roles.
 #### Portal Navigation
 [![Profile Home](https://img.shields.io/badge/Profile_Home-2563EB?style=for-the-badge)](https://github.com/Samuelnnadi/Samuelnnadi)
 [![Repositories](https://img.shields.io/badge/Repositories-0EA5E9?style=for-the-badge)](https://github.com/Samuelnnadi?tab=repositories)
