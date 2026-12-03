@@ -1,76 +1,48 @@
-<svg viewBox="0 0 1200 520" width="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="520" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070B19" />
-      <stop offset="50%" stop-color="#140F33" />
-      <stop offset="100%" stop-color="#081229" />
-    </linearGradient>
-    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="520" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="50%" stop-color="#A855F7" />
-      <stop offset="100%" stop-color="#EC4899" />
-    </linearGradient>
-    <linearGradient id="titleGrad" x1="48" y1="50" x2="780" y2="120" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FDE68A" />
-      <stop offset="45%" stop-color="#38BDF8" />
-      <stop offset="100%" stop-color="#E879F9" />
-    </linearGradient>
-  </defs>
+Hi, my name is Samuel Nnadi.
 
-  <rect x="6" y="6" width="1188" height="508" rx="26" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="4" />
+Machine Learning · Full-Stack Web Development · Business Intelligence (Tableau / Power BI) · Salesforce Development
 
-  <path d="M760 20 C880 120 1020 -20 1185 95" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="3" fill="none" />
-  <path d="M790 55 C910 155 1045 15 1185 135" stroke="#A855F7" stroke-opacity="0.32" stroke-width="3" fill="none" />
-  <path d="M825 90 C945 185 1070 50 1185 175" stroke="#EC4899" stroke-opacity="0.25" stroke-width="2.5" fill="none" />
+> 🎯 **Open to:** Machine Learning, Full-Stack Web Development, Business Intelligence (Tableau / Power BI), and Salesforce Developer roles.
 
-  <circle cx="1110" cy="80" r="6" fill="#38BDF8" />
-  <circle cx="1145" cy="120" r="4.5" fill="#A855F7" />
-  <circle cx="1075" cy="145" r="5" fill="#10B981" />
+#### Portal Navigation
+[![Profile Home](https://img.shields.io/badge/Profile_Home-2563EB?style=for-the-badge)](https://github.com/Samuelnnadi/Samuelnnadi)
+[![Repositories](https://img.shields.io/badge/Repositories-0EA5E9?style=for-the-badge)](https://github.com/Samuelnnadi?tab=repositories)
+[![Featured Projects](https://img.shields.io/badge/Featured_Projects-7C3AED?style=for-the-badge)](#featured-projects)
+[![Charts](https://img.shields.io/badge/Charts-10B981?style=for-the-badge)](#visualizations--charts)
 
-  <text x="48" y="92" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="900" fill="url(#titleGrad)">Hi, I&#39;m Samuel Nnadi</text>
+#### Featured Projects
+| Project | Domain & Impact | Stack |
+| :--- | :--- | :--- |
+| **[Specdums Governance Portal](https://github.com/Samuelnnadi/Specdums-governance-portal)** | Digital corporate governance, shareholder administration, financial tracking & resolutions portal | `JavaScript` · `HTML/CSS` · `Google Apps Script` |
+| **[Cancer Detector](https://github.com/Samuelnnadi/Cancer-detector)** | Automated medical image screening & diagnostic classification pipeline | `Python` · `Deep Learning` · `Computer Vision` |
+| **[Brain Cancer Detection](https://github.com/Samuelnnadi/brain-cancer-detection)** | MRI tumor classification and neural network evaluation workflow | `Jupyter Notebook` · `Python` · `CNN` |
+| **[Health Insurance Predictor](https://github.com/Samuelnnadi/Health-insurance-predictor)** | Predictive healthcare cost & risk modeling with regression & ensemble ML | `Jupyter Notebook` · `Python` · `XGBoost / ML` |
+| **[Ngwo Community Portal](https://github.com/Samuelnnadi/ngwo)** | Community engagement, coordination & information web platform | `JavaScript` · `Web Dev` |
+| **[Industrial Project Submission](https://github.com/Samuelnnadi/Industrial-Project-submission)** | Structured TypeScript application & end-to-end engineering deliverable | `TypeScript` · `Full-Stack` |
 
-  <text x="48" y="152" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#F1F5F9">I&#39;m</text>
+#### Project Showcase Cards
+[![Pinned Project Showcase](./project-showcase.svg?v=2)](https://github.com/Samuelnnadi?tab=repositories)
 
-  <rect x="110" y="122" width="256" height="42" rx="10" fill="#10B981" fill-opacity="0.24" stroke="#10B981" stroke-width="2.2" />
-  <text x="238" y="150" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#6EE7B7">Machine Learning</text>
+#### Core Stack & ML Models
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow_/_PyTorch-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=111827)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=111827)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat&logo=salesforce&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=111827)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=111827)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 
-  <text x="384" y="152" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#F1F5F9">&amp;</text>
+**ML Architectures:** `MobileNetV2 / V3` · `YOLOv8` · `ResNet & EfficientNet` · `BERT / Transformers` · `XGBoost & Random Forest`
 
-  <rect x="416" y="122" width="336" height="42" rx="10" fill="#3B82F6" fill-opacity="0.26" stroke="#38BDF8" stroke-width="2.2" />
-  <text x="584" y="150" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#93C5FD">Full-Stack Web Developer</text>
+#### Visualizations & Charts
+![Language & Stack Breakdown](./lang-breakdown.svg)
 
-  <text x="48" y="212" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#E2E8F0">Building deep learning &amp; ML models:</text>
+![Commit & PR Velocity](./commit-velocity.svg)
 
-  <rect x="425" y="187" width="132" height="34" rx="17" fill="#10B981" fill-opacity="0.24" stroke="#10B981" stroke-width="1.8" />
-  <text x="491" y="210" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="700" fill="#6EE7B7">MobileNet</text>
-
-  <rect x="569" y="187" width="108" height="34" rx="17" fill="#A855F7" fill-opacity="0.24" stroke="#A855F7" stroke-width="1.8" />
-  <text x="623" y="210" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="700" fill="#E9D5FF">YOLOv8</text>
-
-  <rect x="689" y="187" width="104" height="34" rx="17" fill="#A855F7" fill-opacity="0.24" stroke="#A855F7" stroke-width="1.8" />
-  <text x="741" y="210" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="700" fill="#E9D5FF">ResNet</text>
-
-  <rect x="805" y="187" width="90" height="34" rx="17" fill="#A855F7" fill-opacity="0.24" stroke="#A855F7" stroke-width="1.8" />
-  <text x="850" y="210" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="700" fill="#E9D5FF">BERT</text>
-
-  <rect x="907" y="187" width="118" height="34" rx="17" fill="#A855F7" fill-opacity="0.24" stroke="#A855F7" stroke-width="1.8" />
-  <text x="966" y="210" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="700" fill="#E9D5FF">XGBoost</text>
-
-  <text x="48" y="256" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="21" fill="#E2E8F0">Full-stack web applications, <tspan font-weight="800" fill="#FFFFFF">MongoDB &amp; Firebase</tspan> backends, <tspan font-weight="800" fill="#38BDF8">Salesforce</tspan> workflows,</text>
-
-  <text x="48" y="298" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="21" fill="#E2E8F0">and interactive data analytics dashboards with</text>
-
-  <rect x="515" y="273" width="110" height="34" rx="17" fill="#F97316" fill-opacity="0.25" stroke="#F97316" stroke-width="1.8" />
-  <text x="570" y="296" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="700" fill="#FED7AA">Tableau</text>
-
-  <text x="638" y="298" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#E2E8F0">&amp;</text>
-
-  <rect x="665" y="273" width="122" height="34" rx="17" fill="#F97316" fill-opacity="0.25" stroke="#F97316" stroke-width="1.8" />
-  <text x="726" y="296" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="700" fill="#FED7AA">Power BI</text>
-
-  <rect x="48" y="336" width="1104" height="96" rx="16" fill="#1E1B4B" fill-opacity="0.65" stroke="#A855F7" stroke-opacity="0.85" stroke-width="2.2" />
-  <text x="74" y="376" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#FFFFFF">Open to Roles:</text>
-  <text x="74" y="410" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="600" fill="#E2E8F0">Machine Learning | Full-Stack Web Development | Business Intelligence (Tableau / Power BI) | Salesforce Developer</text>
-
-  <text x="48" y="478" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#38BDF8">&gt;_ Python | TypeScript | TensorFlow | React | Node.js | MongoDB | Firebase | Salesforce</text>
-</svg>
+#### Connect
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Samuelnnadi)
