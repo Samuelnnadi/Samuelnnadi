@@ -1,8 +1,4 @@
-### 👋 Hi, I'm Samuel Nnadi| Machine Learning & Full-Stack Web Developer
-
-Building deep learning & ML models (**MobileNet**, **YOLOv8**, **ResNet**, **BERT**, **XGBoost**), full-stack web applications, **MongoDB** & **Firebase** backends, **Salesforce** workflows, and interactive **Tableau** & **Power BI** dashboards.
-
-> 🎯 **Open to:** Machine Learning, Full-Stack Web Development, Business Intelligence (Tableau / Power BI), and Salesforce Developer roles.
+![Samuel Nnadi — ML & Full-Stack Web Developer](./hero-banner.svg?v=1) Machine Learning, Full-Stack Web Development, Business Intelligence (Tableau / Power BI), and Salesforce Developer roles.
 
 #### Portal Navigation
 [![Profile Home](https://img.shields.io/badge/Profile_Home-2563EB?style=for-the-badge)](https://github.com/Samuelnnadi/Samuelnnadi)
