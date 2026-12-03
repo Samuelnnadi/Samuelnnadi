@@ -1,12 +1,14 @@
-<img src="./hero-banner.svg?v=5" width="100%" alt="Samuel Nnadi — ML & Full-Stack Web Developer" />
+Hi, my name is Samuel Nnadi.
+
+Machine Learning · Full-Stack Web Development · Business Intelligence (Tableau / Power BI) · Salesforce Development
 
 > 🎯 **Open to:** Machine Learning, Full-Stack Web Development, Business Intelligence (Tableau / Power BI), and Salesforce Developer roles.
 
 #### Portal Navigation
-[![Profile Home](https://img.shields.io/badge/Profile_Home-3B82F6?style=for-the-badge)](https://github.com/Samuelnnadi/Samuelnnadi)
-[![Repositories](https://img.shields.io/badge/Repositories-38BDF8?style=for-the-badge)](https://github.com/Samuelnnadi?tab=repositories)
-[![Featured Projects](https://img.shields.io/badge/Featured_Projects-8B5CF6?style=for-the-badge)](#featured-projects)
-[![Charts](https://img.shields.io/badge/Charts-34D399?style=for-the-badge)](#visualizations--charts)
+[![Profile Home](https://img.shields.io/badge/Profile_Home-2563EB?style=for-the-badge)](https://github.com/Samuelnnadi/Samuelnnadi)
+[![Repositories](https://img.shields.io/badge/Repositories-0EA5E9?style=for-the-badge)](https://github.com/Samuelnnadi?tab=repositories)
+[![Featured Projects](https://img.shields.io/badge/Featured_Projects-7C3AED?style=for-the-badge)](#featured-projects)
+[![Charts](https://img.shields.io/badge/Charts-10B981?style=for-the-badge)](#visualizations--charts)
 
 #### Featured Projects
 | Project | Domain & Impact | Stack |
@@ -43,4 +45,4 @@
 ![Commit & PR Velocity](./commit-velocity.svg)
 
 #### Connect
-[![GitHub](https://img.shields.io/badge/GitHub-4B5563?style=flat&logo=github&logoColor=white)](https://github.com/Samuelnnadi)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Samuelnnadi)
